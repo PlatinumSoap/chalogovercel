@@ -1,0 +1,7 @@
+{
+  "name": "Chalo Go (Rasta Ride)",
+  "description": "A lightweight travel app for real-time bus tracking. Conductors share their live location, and passengers can track buses, subscribe to trips, and receive stop announcements.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
